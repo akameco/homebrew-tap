@@ -1,8 +1,8 @@
 class Tailrex < Formula
   desc "Use your Mac's Rex terminal sessions from your phone over Tailscale"
   homepage "https://github.com/akameco/tailrex"
-  url "https://github.com/akameco/tailrex/releases/download/v0.2.0/tailrex-v0.2.0.tar.gz"
-  sha256 "3cd49c9f7945275b5dd675acd2e3797df7985ad4834a8d8028ac82b288304ea6"
+  url "https://github.com/akameco/tailrex/releases/download/v0.3.0/tailrex-v0.3.0.tar.gz"
+  sha256 "264d852dafed053a191a639d920de3b3c8e7be82ebfc59f99b8d5cf0eb36d13f"
   license "MIT"
 
   depends_on :macos
